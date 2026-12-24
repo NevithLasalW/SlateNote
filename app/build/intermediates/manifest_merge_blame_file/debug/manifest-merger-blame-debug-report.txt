@@ -1,0 +1,258 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.slatenote.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:4:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.12.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.slatenote.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.12.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.12.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.slatenote.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.12.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.12.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:6:5-96:19
+20        android:name="com.slatenote.app.SlateNoteApp"
+20-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:7:9-37
+21        android:allowBackup="true"
+21-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:8:9-35
+22        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+22-->[androidx.core:core:1.12.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\440a64c1659b3784956be1ef27019da1\transformed\core-1.12.0\AndroidManifest.xml:28:18-86
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:icon="@mipmap/ic_launcher"
+25-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:9:9-43
+26        android:label="@string/app_name"
+26-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:11:9-41
+27        android:roundIcon="@mipmap/ic_launcher_round"
+27-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:10:9-54
+28        android:supportsRtl="true"
+28-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:12:9-35
+29        android:testOnly="true"
+30        android:theme="@style/Theme.SlateNote" >
+30-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:13:9-47
+31        <activity
+31-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:15:9-26:20
+32            android:name="com.slatenote.app.ui.MainActivity"
+32-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:16:13-44
+33            android:exported="true"
+33-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:17:13-36
+34            android:windowSoftInputMode="adjustResize" >
+34-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:18:13-55
+35            <intent-filter>
+35-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:19:13-22:29
+36                <action android:name="android.intent.action.MAIN" />
+36-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:20:17-69
+36-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:20:25-66
+37
+38                <category android:name="android.intent.category.LAUNCHER" />
+38-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:21:17-77
+38-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:21:27-74
+39            </intent-filter>
+40
+41            <meta-data
+41-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:23:13-25:53
+42                android:name="android.app.shortcuts"
+42-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:24:17-53
+43                android:resource="@xml/shortcuts" />
+43-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:25:17-50
+44        </activity>
+45        <activity
+45-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:28:9-37:20
+46            android:name="com.slatenote.app.ui.EditorActivity"
+46-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:29:13-46
+47            android:exported="true"
+47-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:30:13-36
+48            android:windowSoftInputMode="adjustResize" >
+48-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:31:13-55
+49            <intent-filter>
+49-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:32:13-36:29
+50                <action android:name="android.intent.action.SEND" />
+50-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:33:17-69
+50-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:33:25-66
+51
+52                <category android:name="android.intent.category.DEFAULT" />
+52-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:34:17-76
+52-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:34:27-73
+53
+54                <data android:mimeType="text/plain" />
+54-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:35:17-55
+54-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:35:23-52
+55            </intent-filter>
+56        </activity>
+57        <activity
+57-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:39:9-41:40
+58            android:name="com.slatenote.app.ui.SettingsActivity"
+58-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:40:13-48
+59            android:exported="false" />
+59-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:41:13-37
+60        <activity
+60-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:43:9-45:40
+61            android:name="com.slatenote.app.ui.AboutActivity"
+61-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:44:13-45
+62            android:exported="false" />
+62-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:45:13-37
+63        <activity
+63-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:47:9-49:40
+64            android:name="com.slatenote.app.ui.PdfToolsActivity"
+64-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:48:13-48
+65            android:exported="false" />
+65-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:49:13-37
+66        <activity
+66-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:51:9-53:40
+67            android:name="com.slatenote.app.ui.ImageToPdfActivity"
+67-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:52:13-50
+68            android:exported="false" />
+68-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:53:13-37
+69        <activity
+69-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:55:9-57:40
+70            android:name="com.slatenote.app.ui.PdfMergeActivity"
+70-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:56:13-48
+71            android:exported="false" />
+71-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:57:13-37
+72        <activity
+72-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:59:9-61:40
+73            android:name="com.slatenote.app.ui.PdfSplitActivity"
+73-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:60:13-48
+74            android:exported="false" />
+74-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:61:13-37
+75        <activity
+75-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:63:9-65:40
+76            android:name="com.slatenote.app.ui.PdfCompressActivity"
+76-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:64:13-51
+77            android:exported="false" />
+77-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:65:13-37
+78        <activity
+78-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:67:9-69:40
+79            android:name="com.slatenote.app.ui.PdfToImagesActivity"
+79-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:68:13-51
+80            android:exported="false" />
+80-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:69:13-37
+81        <activity
+81-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:71:9-73:40
+82            android:name="com.slatenote.app.ui.BlackboardActivity"
+82-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:72:13-50
+83            android:exported="false" />
+83-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:73:13-37
+84        <activity
+84-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:75:9-84:20
+85            android:name="com.slatenote.app.ui.PdfViewerActivity"
+85-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:76:13-49
+86            android:exported="true" >
+86-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:77:13-36
+87            <intent-filter>
+87-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:78:13-83:29
+88                <action android:name="android.intent.action.VIEW" />
+88-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:79:17-69
+88-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:79:25-66
+89
+90                <category android:name="android.intent.category.DEFAULT" />
+90-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:34:17-76
+90-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:34:27-73
+91                <category android:name="android.intent.category.BROWSABLE" />
+91-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:81:17-78
+91-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:81:27-75
+92
+93                <data android:mimeType="application/pdf" />
+93-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:35:17-55
+93-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:35:23-52
+94            </intent-filter>
+95        </activity>
+96
+97        <provider
+98            android:name="androidx.core.content.FileProvider"
+98-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:87:13-62
+99            android:authorities="com.slatenote.app.fileprovider"
+99-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:88:13-64
+100            android:exported="false"
+100-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:89:13-37
+101            android:grantUriPermissions="true" >
+101-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:90:13-47
+102            <meta-data
+102-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:91:13-93:54
+103                android:name="android.support.FILE_PROVIDER_PATHS"
+103-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:92:17-67
+104                android:resource="@xml/file_paths" />
+104-->C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\src\main\AndroidManifest.xml:93:17-51
+105        </provider>
+106        <provider
+106-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+107            android:name="androidx.startup.InitializationProvider"
+107-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+108            android:authorities="com.slatenote.app.androidx-startup"
+108-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+109            android:exported="false" >
+109-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+110            <meta-data
+110-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+111                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+111-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+112                android:value="androidx.startup" />
+112-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\40af677edc9e981bf1ec9bb11c8b1d32\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+113            <meta-data
+113-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\bdfc36cc96b3b5dbf1de77c609414b49\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:29:13-31:52
+114                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+114-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\bdfc36cc96b3b5dbf1de77c609414b49\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:30:17-78
+115                android:value="androidx.startup" />
+115-->[androidx.lifecycle:lifecycle-process:2.6.1] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\bdfc36cc96b3b5dbf1de77c609414b49\transformed\lifecycle-process-2.6.1\AndroidManifest.xml:31:17-49
+116            <meta-data
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+117                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+118                android:value="androidx.startup" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+119        </provider>
+120
+121        <receiver
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+122            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+122-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+123            android:directBootAware="false"
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+124            android:enabled="true"
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+125            android:exported="true"
+125-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+126            android:permission="android.permission.DUMP" >
+126-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+127            <intent-filter>
+127-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+128                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+128-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+129            </intent-filter>
+130            <intent-filter>
+130-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+131                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+131-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+132            </intent-filter>
+133            <intent-filter>
+133-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+134                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+134-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+135            </intent-filter>
+136            <intent-filter>
+136-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+137                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+137-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\Mr Warnakulasooriya\.gradle\caches\transforms-3\4dbbd11a74d28bd64c37893cccf57482\transformed\profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+138            </intent-filter>
+139        </receiver>
+140    </application>
+141
+142</manifest>

@@ -1,0 +1,222 @@
+[
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_fab_circle.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_fab_circle.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_editor.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_editor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_blackboard.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_blackboard.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_redo.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_redo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_item_note.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\item_note.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_pdf_viewer.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_pdf_viewer.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_sort.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_sort.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_pdf_compress.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_pdf_compress.xml"
+    },
+    {
+        "merged": "com.slatenote.app-merged_res-29:/drawable_ic_image.xml.flat",
+        "source": "com.slatenote.app-main-31:/drawable/ic_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_settings.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_settings.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_draw.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_draw.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_pdf_to_images.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_pdf_to_images.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_note_row_selected.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_note_row_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_item_pdf_viewer_page.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\item_pdf_viewer_page.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_note_row.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_note_row.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_pdf_tools.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_pdf_tools.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_search_bar.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_search_bar.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_pdf_merge.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_pdf_merge.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_checklist.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_checklist.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-hdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\xml_file_paths.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\xml\\file_paths.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_github.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_github.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_item_pdf_merge_file.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\item_pdf_merge_file.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_share.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_share.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_back.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_back.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_image_to_pdf.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_image_to_pdf.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-xhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_pin.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_pin.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_item_pdf_thumb.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\item_pdf_thumb.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_pdf_split.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_pdf_split.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-xxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_add.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_add.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_toolbar_btn.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_toolbar_btn.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_tag_chip_selected.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_tag_chip_selected.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-xxxhdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_activity_about.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\activity_about.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\xml_shortcuts.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\xml\\shortcuts.xml"
+    },
+    {
+        "merged": "com.slatenote.app-merged_res-29:/layout_activity_editor.xml.flat",
+        "source": "com.slatenote.app-main-31:/layout/activity_editor.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable-nodpi_ic_launcher_foreground.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable-nodpi\\ic_launcher_foreground.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_bg_tag_chip.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\bg_tag_chip.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\layout_item_pdf_image.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\layout\\item_pdf_image.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_undo.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_undo.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-mdpi\\ic_launcher_round.png"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_clear.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_clear.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_more.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_more.xml"
+    },
+    {
+        "merged": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-merged_res-29:\\drawable_ic_linkedin.xml.flat",
+        "source": "C:\\Users\\Mr Warnakulasooriya\\.gradle\\daemon\\8.5\\com.slatenote.app-main-31:\\drawable\\ic_linkedin.xml"
+    }
+]

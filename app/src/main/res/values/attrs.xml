@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="slateBgScreen" format="color" />
+    <attr name="slateBgSurface" format="color" />
+    <attr name="slateBgSelected" format="color" />
+    <attr name="slateBorderSubtle" format="color" />
+    <attr name="slateTextPrimary" format="color" />
+    <attr name="slateTextSecondary" format="color" />
+    <attr name="slateAccent" format="color" />
+</resources>

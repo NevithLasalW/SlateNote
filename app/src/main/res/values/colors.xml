@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light -->
+    <color name="bg_screen">#F4F5F7</color>
+    <color name="bg_surface">#FFFFFF</color>
+    <color name="bg_selected">#E8F0FE</color>
+    <color name="border_subtle">#DCDFE4</color>
+    <color name="border_selected">#1E5EFF</color>
+    <color name="text_primary">#171A1F</color>
+    <color name="text_secondary">#5A6270</color>
+    <color name="accent">#1E5EFF</color>
+    <color name="accent_soft">#EBF1FF</color>
+    <color name="danger">#C62828</color>
+
+    <!-- Classic Dark -->
+    <color name="dark_bg_screen">#121417</color>
+    <color name="dark_bg_surface">#1E2229</color>
+    <color name="dark_bg_selected">#23344D</color>
+    <color name="dark_border_subtle">#2E3440</color>
+    <color name="dark_text_primary">#ECEFF4</color>
+    <color name="dark_text_secondary">#9AA5B4</color>
+    <color name="dark_accent">#7AA2F7</color>
+
+    <!-- True AMOLED Black -->
+    <color name="amoled_bg_screen">#000000</color>
+    <color name="amoled_bg_surface">#121212</color>
+    <color name="amoled_bg_selected">#1A273B</color>
+    <color name="amoled_border_subtle">#262626</color>
+    <color name="amoled_text_primary">#F2F4F7</color>
+    <color name="amoled_text_secondary">#9AA0A6</color>
+    <color name="amoled_accent">#6EA8FE</color>
+
+    <!-- Warm Sepia -->
+    <color name="sepia_bg_screen">#F3ECE0</color>
+    <color name="sepia_bg_surface">#FBF7F0</color>
+    <color name="sepia_bg_selected">#EADBC8</color>
+    <color name="sepia_border_subtle">#DDD0BE</color>
+    <color name="sepia_text_primary">#2F261D</color>
+    <color name="sepia_text_secondary">#6E5D4B</color>
+    <color name="sepia_accent">#B45309</color>
+
+    <!-- Midnight Blue -->
+    <color name="midnight_bg_screen">#0D1520</color>
+    <color name="midnight_bg_surface">#162233</color>
+    <color name="midnight_bg_selected">#1F3552</color>
+    <color name="midnight_border_subtle">#273B56</color>
+    <color name="midnight_text_primary">#E6EDF5</color>
+    <color name="midnight_text_secondary">#8DA2BE</color>
+    <color name="midnight_accent">#58A6FF</color>
+</resources>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="NoWindowAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@null</item>
+        <item name="android:activityOpenExitAnimation">@null</item>
+        <item name="android:activityCloseEnterAnimation">@null</item>
+        <item name="android:activityCloseExitAnimation">@null</item>
+    </style>
+
+    <style name="Theme.SlateNote" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/NoWindowAnimation</item>
+        <item name="android:windowBackground">@color/bg_screen</item>
+        <item name="android:statusBarColor">@color/bg_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="slateBgScreen">@color/bg_screen</item>
+        <item name="slateBgSurface">@color/bg_surface</item>
+        <item name="slateBgSelected">@color/bg_selected</item>
+        <item name="slateBorderSubtle">@color/border_subtle</item>
+        <item name="slateTextPrimary">@color/text_primary</item>
+        <item name="slateTextSecondary">@color/text_secondary</item>
+        <item name="slateAccent">@color/accent</item>
+    </style>
+
+    <style name="Theme.SlateNote.Dark" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/NoWindowAnimation</item>
+        <item name="android:windowBackground">@color/dark_bg_screen</item>
+        <item name="android:statusBarColor">@color/dark_bg_screen</item>
+        <item name="android:navigationBarColor">@color/dark_bg_screen</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="slateBgScreen">@color/dark_bg_screen</item>
+        <item name="slateBgSurface">@color/dark_bg_surface</item>
+        <item name="slateBgSelected">@color/dark_bg_selected</item>
+        <item name="slateBorderSubtle">@color/dark_border_subtle</item>
+        <item name="slateTextPrimary">@color/dark_text_primary</item>
+        <item name="slateTextSecondary">@color/dark_text_secondary</item>
+        <item name="slateAccent">@color/dark_accent</item>
+    </style>
+
+    <style name="Theme.SlateNote.Amoled" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/NoWindowAnimation</item>
+        <item name="android:windowBackground">@color/amoled_bg_screen</item>
+        <item name="android:statusBarColor">@color/amoled_bg_screen</item>
+        <item name="android:navigationBarColor">@color/amoled_bg_screen</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="slateBgScreen">@color/amoled_bg_screen</item>
+        <item name="slateBgSurface">@color/amoled_bg_surface</item>
+        <item name="slateBgSelected">@color/amoled_bg_selected</item>
+        <item name="slateBorderSubtle">@color/amoled_border_subtle</item>
+        <item name="slateTextPrimary">@color/amoled_text_primary</item>
+        <item name="slateTextSecondary">@color/amoled_text_secondary</item>
+        <item name="slateAccent">@color/amoled_accent</item>
+    </style>
+
+    <style name="Theme.SlateNote.Sepia" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/NoWindowAnimation</item>
+        <item name="android:windowBackground">@color/sepia_bg_screen</item>
+        <item name="android:statusBarColor">@color/sepia_bg_surface</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="slateBgScreen">@color/sepia_bg_screen</item>
+        <item name="slateBgSurface">@color/sepia_bg_surface</item>
+        <item name="slateBgSelected">@color/sepia_bg_selected</item>
+        <item name="slateBorderSubtle">@color/sepia_border_subtle</item>
+        <item name="slateTextPrimary">@color/sepia_text_primary</item>
+        <item name="slateTextSecondary">@color/sepia_text_secondary</item>
+        <item name="slateAccent">@color/sepia_accent</item>
+    </style>
+
+    <style name="Theme.SlateNote.Midnight" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowAnimationStyle">@style/NoWindowAnimation</item>
+        <item name="android:windowBackground">@color/midnight_bg_screen</item>
+        <item name="android:statusBarColor">@color/midnight_bg_screen</item>
+        <item name="android:navigationBarColor">@color/midnight_bg_screen</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="slateBgScreen">@color/midnight_bg_screen</item>
+        <item name="slateBgSurface">@color/midnight_bg_surface</item>
+        <item name="slateBgSelected">@color/midnight_bg_selected</item>
+        <item name="slateBorderSubtle">@color/midnight_border_subtle</item>
+        <item name="slateTextPrimary">@color/midnight_text_primary</item>
+        <item name="slateTextSecondary">@color/midnight_text_secondary</item>
+        <item name="slateAccent">@color/midnight_accent</item>
+    </style>
+</resources>

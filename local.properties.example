@@ -1,0 +1,3 @@
+sdk.dir=C:/Path/To/Android/Sdk
+# Optional: endpoint for daily anonymous install/open counter
+PING_URL=
