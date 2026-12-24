@@ -1,4 +1,0 @@
-com.slatenote.app.test.app-androidTest-0 C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\build\generated\res\resValues\androidTest\debug
-com.slatenote.app.test.app-mergeDebugAndroidTestResources-1 C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
-com.slatenote.app.test.app-mergeDebugAndroidTestResources-2 C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
-com.slatenote.app.test.app-merged_res-3 C:\Users\Mr Warnakulasooriya\Desktop\SlateNote\app\build\intermediates\merged_res\debugAndroidTest
